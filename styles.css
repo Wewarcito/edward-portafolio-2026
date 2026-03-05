@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #c4b5fd, #93c5fd);
+    color: #1e293b;
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+header p {
+    margin-top: 15px;
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+/* Secciones */
+section {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Títulos */
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+h2::after {
+    content: "";
+    width: 50px;
+    height: 4px;
+    background: #c4b5fd;
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    border-radius: 2px;
+}
+
+/* Habilidades */
+ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+li {
+    background: #f1f5f9;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    background: #fbcfe8;
+    transform: translateY(-5px);
+}
+
+/* Proyectos */
+.proyecto {
+    background: #f1f5f9;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.proyecto:hover {
+    background: #e0e7ff;
+    transform: scale(1.02);
+}
+
+/* Contacto */
+.contacto p {
+    margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    section {
+        margin: 30px 15px;
+        padding: 25px;
+    }
+}
